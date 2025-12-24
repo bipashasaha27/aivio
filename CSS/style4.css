@@ -992,7 +992,7 @@ label>span {
         top: 0;
         bottom: 0;
         right: -100;
-        width: 50%;
+        width: 72%;
         height: 100vh;
         background: black;
         transition: 0.5s linear;
@@ -1033,6 +1033,14 @@ label>span {
         margin-bottom: 20px;
     }
 
+    .nav-btn>.primary-btn {
+        padding: 10px 20px;
+        font-size: 20px;
+    }
+
+    .nav-btn>.secondary-btn {
+        text-decoration: underline white;
+    }
 
     /* banner-sec */
     .banner-content>.title1 {
@@ -1184,7 +1192,7 @@ label>span {
     }
 }
 
-@media screen and (max-width:320px) {
+@media screen and (max-width:400px) {
     .navbar-links {
         width: 77%;
     }
@@ -1198,3 +1206,18 @@ label>span {
         text-decoration: underline white;
     }
 }
+
+/* @media screen and (max-width:320px) {
+    .navbar-links {
+        width: 77%;
+    }
+
+    .nav-btn>.primary-btn {
+        padding: 10px 20px;
+        font-size: 20px;
+    }
+
+    .nav-btn>.secondary-btn {
+        text-decoration: underline white;
+    }
+} */

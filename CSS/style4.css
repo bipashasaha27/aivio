@@ -1183,3 +1183,18 @@ label>span {
         margin-top: 40px;
     }
 }
+
+@media screen and (max-width:320px) {
+    .navbar-links {
+        width: 77%;
+    }
+
+    .nav-btn>.primary-btn {
+        padding: 10px 20px;
+        font-size: 20px;
+    }
+
+    .nav-btn>.secondary-btn {
+        text-decoration: underline white;
+    }
+}

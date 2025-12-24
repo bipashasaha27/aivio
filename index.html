@@ -491,6 +491,15 @@
         menu.addEventListener("click", () => {
             navbarLinks.classList.toggle("active");
             menu.classList.toggle("animate");
+            if (open == true) {
+                document.documentElement.style.overflow = "auto";
+                document.body.style.overflow = "auto";
+                open = false;
+            } else {
+                document.documentElement.style.overflow = "hidden";
+                document.body.style.overflow = "hidden";
+                open = true;
+            }
         });
         AOS.init();
     </script>
